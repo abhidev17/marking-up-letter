@@ -3,218 +3,134 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A premium semantic HTML letter page for a Ph.D. application response from NovaTech Institute of Advanced Sciences.">
-  <title>Marking Up a Letter | NovaTech Institute</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="A semantic HTML letter page for a research invitation from Neymar Jr. to Leo Messi.">
+  <title>Marking Up a Letter | Research Invitation</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="page">
     <article class="letter" aria-labelledby="letter-title">
-      <header class="hero">
-        <div class="hero__brand">
-          <div class="brand-mark" aria-hidden="true">NI</div>
-          <div>
-            <p class="eyebrow">NovaTech Institute of Advanced Sciences</p>
-            <h1 id="letter-title">Ph.D. Application Response</h1>
-            <h2>Artificial Intelligence and Human-Centered Computing</h2>
-          </div>
-        </div>
+      <header class="letter-header">
+        <p class="letter-kicker">Global Sports &amp; Technology Research Center</p>
+        <h1 id="letter-title">Research Invitation Letter</h1>
+        <p class="letter-subtitle">Sports Analytics Program</p>
 
-        <div class="hero__meta">
-          <!-- The time element marks the formal dispatch date of the letter. -->
-          <p class="date-badge"><time datetime="2026-06-21">21 June 2026</time></p>
-          <p class="file-note">Reference: NTIAS-PHD-2026-047</p>
-        </div>
+        <p class="date-line">
+          <time datetime="2026-06-21">21 June 2026</time>
+        </p>
       </header>
 
-      <div class="correspondence-grid">
-        <section aria-labelledby="sender-heading" class="panel panel--glass">
-          <h2 id="sender-heading">Sender</h2>
-          <!-- Sender details use the address element because they represent formal contact information. -->
-          <address class="contact-card">
-            <strong>Dr. Neymar Jr</strong><br>
-            Senior Research Fellow<br>
-            Quantum Computing &amp; Artificial Intelligence Division<br>
-            NovaTech Institute of Advanced Sciences<br>
-            Cambridge, United Kingdom
-          </address>
-        </section>
-
-        <section aria-labelledby="recipient-heading" class="panel panel--glass">
-          <h2 id="recipient-heading">Recipient</h2>
-          <!-- Recipient details also use address to preserve correspondence semantics. -->
-          <address class="contact-card">
-            <strong>Mr. Leo Messi</strong><br>
-            Prospective Ph.D. Research Candidate<br>
-            Computer Science Engineering<br>
-            Kerala, India
-          </address>
-        </section>
-      </div>
-
-      <section class="panel panel--subject" aria-labelledby="subject-heading">
-        <h2 id="subject-heading">Subject: Response regarding your Ph.D. application</h2>
+      <section aria-labelledby="sender-heading">
+        <h2 id="sender-heading">Sender</h2>
+        <address>
+          <strong>Leo Messi</strong><br>
+          Prospective Research Student<br>
+          Sports Analytics Program<br>
+          Rosario, Argentina
+        </address>
       </section>
 
-      <section class="letter-body" aria-labelledby="greeting-heading">
-        <h2 id="greeting-heading">Dear Mr. Messi,</h2>
+      <section aria-labelledby="recipient-heading">
+        <h2 id="recipient-heading">Recipient</h2>
+        <address>
+          <strong>Neymar Jr.</strong><br>
+          Senior Research Fellow<br>
+          Global Sports &amp; Technology Research Center<br>
+          São Paulo, Brazil
+        </address>
+      </section>
+
+      <section aria-labelledby="subject-heading">
+        <h2 id="subject-heading">Subject: Research application and supervision enquiry</h2>
+      </section>
+
+      <section aria-labelledby="greeting-heading">
+        <h2 id="greeting-heading">Dear Neymar Jr.,</h2>
 
         <p>
-          Thank you for your application to our doctoral programme in <strong>Artificial Intelligence and Human-Centered Computing</strong>.
-          The admissions committee has completed its initial review and was encouraged by the balance you demonstrated between
-          technical depth and a clear commitment to user-centered design. Your academic preparation in Computer Science
-          Engineering and your stated interest in responsible AI are both well aligned with the research agenda of our division.
+          Thank you for considering my interest in the Sports Analytics Program. I am writing to express my enthusiasm for
+          the research opportunities connected to your work at the Global Sports &amp; Technology Research Center. The clarity
+          of your approach to <strong>sports analytics</strong> and performance research is especially encouraging to students like me.
         </p>
 
         <p>
-          We were particularly interested in your proposal on adaptive interface systems for multilingual environments. The
-          committee noted your focus on fairness, accessibility, and interpretability, which reflects the kind of research
-          thinking we seek in candidates who will contribute to both theoretical inquiry and practical deployment.
-          Our laboratory work examines large-scale interaction data, small-sample prototyping, and human evaluation studies
-          across systems ranging from assistive tools to decision-support platforms.
+          My academic interest lies in performance modelling, match analysis, and athlete well-being. I am particularly drawn
+          to research that combines evidence, careful observation, and practical impact. I believe your team’s work offers a
+          valuable environment for developing that kind of study with rigor and purpose.
         </p>
 
         <blockquote>
           <p>
-            “Doctoral research at NovaTech is expected to combine scientific rigor with measurable human benefit.”
+            “Strong research begins with curiosity, careful observation, and a willingness to learn from evidence.”
           </p>
         </blockquote>
 
         <p>
-          Based on this review, we are pleased to invite you to the next stage of the admissions process. Before your interview,
-          please submit the following documents as a single PDF package via the applicant portal:
+          To support my application, I have prepared the following documents and would be glad to provide them for your
+          review:
         </p>
 
+        <ul>
+          <li>Official academic transcripts.</li>
+          <li>A short research statement describing my interests.</li>
+          <li>Two letters of reference from academic or professional contacts.</li>
+          <li>A current curriculum vitae.</li>
+        </ul>
+
+        <p>
+          If invited to discuss possible research directions, I would be keen to explore player workload analysis, injury
+          prevention, and team strategy evaluation. These topics can support research that is both rigorous and useful,
+          especially when guided by clear methodology and transparent reporting.
+        </p>
+
+        <h3>Small Timeline</h3>
         <ol>
-          <li>Official transcripts from all completed academic programmes.</li>
-          <li>A revised research proposal of no more than 1,500 words.</li>
-          <li>Two academic references on institutional letterhead.</li>
-          <li>Proof of English-language proficiency, if required.</li>
-          <li>A brief statement describing your preferred research tools and datasets.</li>
+          <li>Application review: <time datetime="2026-06-24">24 June 2026</time></li>
+          <li>Supervisor interview: <time datetime="2026-06-30">30 June 2026</time></li>
+          <li>Final response: <time datetime="2026-07-10">10 July 2026</time></li>
         </ol>
 
-        <section class="subsection" aria-labelledby="research-areas-heading">
-          <h3 id="research-areas-heading">Research Areas of Interest</h3>
-          <p>
-            Your application aligns especially well with the following areas, each of which is active within the institute:
-          </p>
-
-          <ul class="feature-list">
-            <li>Artificial Intelligence</li>
-            <li>Machine Learning</li>
-            <li>Human Computer Interaction</li>
-            <li>Data Science</li>
-          </ul>
-        </section>
-
-        <section class="subsection" aria-labelledby="timeline-heading">
-          <h3 id="timeline-heading">Admission Timeline</h3>
-          <p>
-            The admissions process will proceed according to the following stages, subject to final verification of documents:
-          </p>
-
-          <ol class="timeline">
-            <li>
-              <span class="timeline__title">Application Review</span>
-              <span class="timeline__text">Committee screening of academic record, proposal quality, and fit with the programme.</span>
-            </li>
-            <li>
-              <span class="timeline__title">Technical Interview</span>
-              <span class="timeline__text">A live discussion on research methods, design choices, and problem formulation.</span>
-            </li>
-            <li>
-              <span class="timeline__title">Research Proposal Evaluation</span>
-              <span class="timeline__text">Assessment of scope, originality, and feasibility of the proposed doctoral work.</span>
-            </li>
-            <li>
-              <span class="timeline__title">Final Decision</span>
-              <span class="timeline__text">Notification of outcome after panel deliberation and scholarship allocation review.</span>
-            </li>
-          </ol>
-        </section>
-
         <p>
-          If shortlisted, you will be invited to a technical interview on <time datetime="2026-07-14T10:00">14 July 2026 at 10:00</time>.
-          The interview panel will include faculty members from the AI and HCI groups, as well as one current doctoral researcher.
-          The conversation will focus on your research objectives, your approach to evaluation, and your readiness to engage
-          with mixed-method studies involving both quantitative metrics and qualitative user feedback.
+          The interview would be conducted online and would focus on my research goals, familiarity with data analysis, and
+          ability to discuss findings clearly. I understand that the discussion may include methods, sample selection, and the
+          interpretation of both qualitative and quantitative results. I would also be prepared to discuss relevant
+          <abbr title="application programming interface">API</abbr> tools and data handling approaches.
         </p>
 
         <p>
-          Please also note the key deadlines below. Supporting documents must be received by <time datetime="2026-07-03">3 July 2026</time>.
-          Interview invitations will be issued by <time datetime="2026-07-09">9 July 2026</time>, and the final admissions decision will be
-          communicated by <time datetime="2026-07-28">28 July 2026</time>.
+          I kindly ask that you review my application by <time datetime="2026-06-29">29 June 2026</time>. If needed, you may
+          contact me at <a href="mailto:admissions@sportsresearch.example">admissions@sportsresearch.example</a> or share any
+          programme details through the <a href="https://example.com/sports-analytics-program">Sports Analytics Program</a> page.
         </p>
 
-        <section class="scholarship panel panel--highlight" aria-labelledby="scholarship-heading">
-          <h3 id="scholarship-heading">Available Scholarship Benefits</h3>
-          <p>
-            NovaTech offers a competitive scholarship package for exceptional candidates. Successful applicants may be considered for:
-          </p>
-
-          <ul class="benefits-list">
-            <li>Tuition Coverage</li>
-            <li>Research Funding</li>
-            <li>Conference Sponsorship</li>
-            <li>Housing Assistance</li>
-          </ul>
-
-          <p>
-            The scholarship review also takes into account the scale of the research environment, where projects may involve
-            datasets exceeding 10<sup>6</sup> interaction events and response modelling on socially diverse populations.
-            Candidate proposals that examine factors such as co<sub>2</sub>-aware computing, adaptive UI latency, or fairness in ranking
-            are especially welcome.
-          </p>
-        </section>
+        <h3>Requirements</h3>
+        <ul>
+          <li>A completed application form.</li>
+          <li>Supporting academic records.</li>
+          <li>A short statement of research interest.</li>
+          <li>References or recommendation letters.</li>
+        </ul>
 
         <p>
-          Our current team is exploring research opportunities across inclusive AI, explainable models, and personalized systems
-          for education, healthcare, and civic technology. We believe your profile could contribute meaningfully to this work,
-          especially if your doctoral plan continues to emphasize measurable human impact alongside strong technical execution.
+          I appreciate your time and consideration. I believe my interests could contribute meaningfully to the programme,
+          and I would be grateful for the opportunity to discuss the next steps with you in more detail.
         </p>
 
-        <p>
-          Should you require clarification at any stage, please write to the admissions office at
-          <a href="mailto:admissions@novatech-institute.ac.uk">admissions@novatech-institute.ac.uk</a> or call
-          <a href="tel:+441223778900">+44 1223 778 900</a>. Additional programme details are available on the
-          <a href="https://www.novatech-institute.ac.uk/research/phd-ai-hcc">NovaTech doctoral programme page</a>.
-        </p>
-
-        <p>
-          We appreciate the time and care you have invested in this application. We look forward to the possibility of speaking
-          with you and learning more about how your work may advance the institute’s mission in human-centered computing.
-        </p>
-
-        <p>
-          Yours sincerely,
-        </p>
+        <p>Yours sincerely,</p>
 
         <p class="signature">
-          <strong>Dr. Neymar Jr</strong><br>
-          Senior Research Fellow<br>
-          Quantum Computing &amp; Artificial Intelligence Division
+          <strong>Leo Messi</strong><br>
+          Prospective Research Student<br>
+          Sports Analytics Program
         </p>
       </section>
 
-      <footer class="letter-footer">
-        <div>
-          <p class="footer-heading">Contact Information</p>
-          <address>
-            NovaTech Institute of Advanced Sciences<br>
-            Cambridge, United Kingdom<br>
-            <a href="mailto:admissions@novatech-institute.ac.uk">admissions@novatech-institute.ac.uk</a>
-          </address>
-        </div>
-
-        <div class="footer-note">
-          <p>
-            This correspondence is issued electronically and may be verified against the institutional record for the
-            <abbr title="Doctor of Philosophy">Ph.D.</abbr> admissions cycle.
-          </p>
-        </div>
+      <footer>
+        <address>
+          Sports Analytics Program<br>
+          Rosario, Argentina<br>
+          <a href="mailto:admissions@sportsresearch.example">admissions@sportsresearch.example</a>
+        </address>
       </footer>
     </article>
   </main>
